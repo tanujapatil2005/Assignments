@@ -1,0 +1,127 @@
+
+/* Overall page */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.page-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Main section */
+
+.maindiv {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(225, 235, 247);
+    padding: 25px 15px 40px;
+}
+
+/* Heading */
+
+.div1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(3, 3, 114);
+}
+
+.div1 h3 {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.div1 h6 {
+    color: #555;
+}
+
+/* Form card */
+
+.Login-card {
+    width: 550px;
+    max-width: 100%;
+    padding: 30px;
+}
+
+/* Form fields */
+
+.form-field {
+    padding-bottom: 15px;
+    color: rgb(3, 3, 114);
+}
+
+.form-field label {
+    margin-bottom: 5px;
+}
+
+.form-control {
+    width: 100%;
+}
+
+/* Submit button */
+
+.btn-solid {
+    background-color: rgb(3, 3, 114);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.btn-solid:hover {
+    background-color: rgb(2, 2, 85);
+    color: white;
+}
+
+/* Footer */
+
+.footer {
+    width: 100%;
+    background-color: rgb(15, 55, 91);
+    color: white;
+    text-align: center;
+    padding: 20px 10px 10px;
+}
+
+.footer h6 {
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.footer hr {
+    border-color: white;
+    opacity: 0.3;
+}
+
+.footer .copyright {
+    margin-bottom: 0;
+    font-size: 12px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 576px) {
+
+    .Login-card {
+        padding: 20px !important;
+    }
+
+    .div1 h3 {
+        font-size: 23px;
+    }
+}
