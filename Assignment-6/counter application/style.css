@@ -1,0 +1,38 @@
+
+.custom-bg {
+  width: 60%;
+  max-width: 600px;
+  height: 70vh;
+  background-color: #f0f4f9;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+  padding: 10px 10px;
+    gap: 15px
+}
+
+.inner {
+  width: 100%; 
+  height:50dvh;             
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;   
+ align-items: center;    
+  margin-top: 0;
+  align-self: flex-start;
+}
+
+.zero {
+  width: 100%; 
+  height:15dvh;             
+  background-color: rgb(210, 208, 208);
+  display: flex;
+  flex-direction: column;   
+ align-items: center;    
+  margin-top: 0;
+  align-self: flex-start;
+  text-align: center;
+}
+

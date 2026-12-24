@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter application</title>
+     <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="d-flex justify-content-center align-items-center min-vh-100">
+ 
+<div class="counter-card custom-bg rounded-4 shadow-lg p-4 p-sm-5">
+    
+    <div class = "inner bg-white rounded-5 shadow-lg p-4 p-sm-5">
+        <h2>🧮Counter Application</h2>
+            <div class = "zero custom-bg rounded-4 shadow-lg p-4 p-sm-5">
+              <h1 id = "counter-value" class = "mb-0">0</h1>
+            </div>
+            <br><br>
+   
+
+<div class="d-flex flex-row justify-content-between gap-2 w-100">
+
+   <button class="btn-solid btn-styled theme-danger flex-fill " onclick="decrement()">  − Decrement</button>
+      
+    </button>
+
+    <button class="btn-solid btn-styled theme-success flex-fill" onclick="increment()"> + Increment</button>
+       
+    </button>
+
+   <button class="btn-solid btn-styled theme-secondary flex-fill" onclick="reset()" onclick="decrement()"> ⟳ Reset</button>
+       
+    </button>
+
+</div>
+   </div>
+
+   <!-- 3 Status Boxes -->
+<div class="d-flex justify-content-between gap-3 w-100 mt-4">
+  
+  <div class="status-box bg-white rounded-4 shadow-sm p-3 text-center flex-fill">
+    <h2 class="fw-bold text-success mb-1">5</h2>
+    <p class="small text-muted mb-0">(Positive Value)</p>
+  </div>
+
+  <div class="status-box bg-white rounded-4 shadow-sm p-3 text-center flex-fill">
+    <h2 class="fw-bold text-danger mb-1">-3</h2>
+    <p class="small text-muted mb-0">(Negative Value)</p>
+  </div>
+
+  <div class="status-box bg-white rounded-4 shadow-sm p-3 text-center flex-fill">
+    <h2 class="fw-bold text-dark mb-1">0</h2>
+    <p class="small text-muted mb-0">(Zero Value)</p>
+  </div>
+  
+
+</div>
+
+
+
+</div>
+
+
+</div>
+<script>
+  let count = 0;
+  const counterDisplay = document.getElementById("counter-value");
+  
+  function updateDisplay(){
+    counterDisplay.innerText = count;
+     if(count > 0){
+      counterDisplay.style.color = "green";
+     }else if(count < 0){
+        counterDisplay.style.color = "red"
+     }
+     else{
+      counterDisplay.style.color = "black"
+     }
+   
+  }
+  
+function increment(){
+    count++;
+     updateDisplay();
+}
+
+function decrement(){
+    count--;
+     updateDisplay();
+}
+
+function reset(){
+    count = 0;
+     updateDisplay();
+}
+
+updateDisplay();
+</script>
+</body>
+</html> 
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Application</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="d-flex justify-content-center align-items-center min-vh-100">
+ 
+  <!-- Outer Card -->
+  <!-- <div class="counter-card custom-bg rounded-4 shadow-lg p-4 p-sm-5"> -->
+      
+      <!-- White Box (Top) -->
+      <!-- <div class="inner bg-white rounded-5 shadow-lg p-4 p-sm-5">
+          <h2>🧮 Counter Application</h2>
+          <div class="zero rounded-4 shadow-sm p-4 w-100 d-flex justify-content-center align-items-center">
+            <h1 class="mb-0">0</h1>
+          </div>
+
+          <div class="d-flex flex-row justify-content-between gap-2 w-100 mt-3">
+            <button class="btn btn-danger flex-fill">− Decrement</button>
+            <button class="btn btn-success flex-fill">+ Increment</button>
+            <button class="btn btn-secondary flex-fill">⟳ Reset</button>
+          </div>
+      </div> -->
+
+      <!-- 3 Status Boxes (Ab ye .custom-bg ke ANDAR hai, aur .inner ke BAAD) -->
+      <!-- <div class="d-flex justify-content-between gap-3 w-100 mt-4">
+        <div class="status-box bg-white rounded-4 shadow-sm p-3 text-center flex-fill">
+          <h2 class="fw-bold text-success mb-1">5</h2>
+          <p class="small text-muted mb-0">(Positive Value)</p>
+        </div>
+
+        <div class="status-box bg-white rounded-4 shadow-sm p-3 text-center flex-fill">
+          <h2 class="fw-bold text-danger mb-1">-3</h2>
+          <p class="small text-muted mb-0">(Negative Value)</p>
+        </div>
+
+        <div class="status-box bg-white rounded-4 shadow-sm p-3 text-center flex-fill">
+          <h2 class="fw-bold text-dark mb-1">0</h2>
+          <p class="small text-muted mb-0">(Zero Value)</p>
+        </div>
+      </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>  -->

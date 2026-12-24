@@ -1,0 +1,99 @@
+/* Sabse bada wala outer box */
+.outer-purple-bg {
+    background: linear-gradient(135deg, #ece9fc 0%, #e4dffc 100%);
+}
+
+/* Main white card */
+.counter-card.custom-bg {
+    background-color: #ffffff;
+    max-width: 650px;
+    border: 1px solid #dfdafa;
+}
+
+.todo-icon {
+    font-size: 2.3rem;
+    color: #5b3fe8;
+}
+
+.todo-title {
+    color: #0f172a;
+    font-size: 2.1rem;
+    letter-spacing: -0.5px;
+}
+
+.task-input {
+    border: 1.5px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.task-input:focus {
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 0.2rem rgba(124, 58, 237, 0.2);
+}
+
+.add-btn {
+    background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.add-btn:hover {
+    background: linear-gradient(135deg, #6d28d9 0%, #5b21b6 100%);
+}
+
+.stat-total {
+    background-color: #edf4ff;
+    color: #1e293b;
+}
+
+.stat-completed {
+    background-color: #ebf8ee;
+    color: #1e293b;
+}
+
+.task-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    background-color: #ffffff;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.task-item.completed {
+    background-color: #e6f6e8;
+    border-color: #cdeccf;
+}
+
+.task-checkbox {
+    width: 1.25rem;
+    height: 1.25rem;
+    cursor: pointer;
+    accent-color: #1d6ef5;
+}
+
+.task-text {
+    font-size: 1rem;
+    color: #0f172a;
+    font-weight: 500;
+    word-break: break-word;
+}
+
+.delete-btn {
+    background-color: #dc2626;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.delete-btn:hover {
+    background-color: #b91c1c;
+    color: #ffffff;
+}
